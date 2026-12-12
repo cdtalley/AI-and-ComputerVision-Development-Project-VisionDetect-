@@ -1,7 +1,6 @@
 # VisionDetect: Advanced Object Detection with Deep Learning
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CI Status](https://github.com/yourusername/visiondetect/workflows/VisionDetect%20CI/badge.svg)](https://github.com/yourusername/visiondetect/actions)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.10+-red.svg)](https://pytorch.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.8+-orange.svg)](https://www.tensorflow.org/)
@@ -31,8 +30,8 @@ VisionDetect is a comprehensive computer vision framework for object detection u
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/visiondetect.git
-cd visiondetect
+git clone https://github.com/cdtalley/AI-and-ComputerVision-Development-Project-VisionDetect-.git
+cd AI-and-ComputerVision-Development-Project-VisionDetect-
 
 # Create a virtual environment
 python -m venv venv
